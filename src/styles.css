@@ -1,0 +1,14 @@
+.App {
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  margin: 5px 0;
+}
+
+.children {
+  padding-left: 20px;
+}
